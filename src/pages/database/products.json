@@ -1,0 +1,36 @@
+[
+  {
+    "id": "WEB001",
+    "category": "Website",
+    "subCategory": "Landing Page",
+    "name": "Starter Landing Page",
+    "description": "Single page high-converting landing page for lead generation.",
+    "price": 9999,
+    "timelineDays": 3,
+    "pages": 1,
+    "targetBudget": "Low",
+    "suitableFor": [
+      "Startup",
+      "Local Business",
+      "Personal Brand"
+    ],
+    "features": [
+      "Responsive Design",
+      "Contact Form",
+      "WhatsApp Button",
+      "Basic SEO",
+      "Fast Loading"
+    ],
+    "addOns": [
+      "Google Business Profile",
+      "Content Writing"
+    ],
+    "upsell": [
+      "WEB002"
+    ],
+    "crossSell": [
+      "SEO001"
+    ],
+    "status": "Active"
+  }
+]
