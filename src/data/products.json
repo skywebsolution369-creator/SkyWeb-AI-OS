@@ -1,0 +1,30 @@
+[
+  {
+    "id": "website-starter",
+    "name": "Starter Business Website",
+    "price": 25000,
+    "timeline": "10-12 working days",
+    "deliverables": [
+      "Up to 5 pages",
+      "Mobile responsive design",
+      "Contact form",
+      "WhatsApp integration",
+      "Basic SEO setup"
+    ]
+  },
+  {
+    "id": "website-growth",
+    "name": "Growth Business Website",
+    "price": 45000,
+    "timeline": "15-20 working days",
+    "deliverables": [
+      "Up to 10 pages",
+      "Mobile responsive design",
+      "Admin CMS",
+      "Blog section",
+      "Contact form",
+      "WhatsApp integration",
+      "Basic SEO setup"
+    ]
+  }
+]
